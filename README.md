@@ -1,0 +1,2 @@
+# accessdenied
+soc cybersecurity project
